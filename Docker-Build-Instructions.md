@@ -1,4 +1,4 @@
-This pages provides information on how to create a Docker build environment for mlw-xsheet.
+This page provides information on how to create a Docker build environment for mlw-xsheet.
 
 # Build the image
 
