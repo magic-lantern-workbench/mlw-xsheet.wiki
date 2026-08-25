@@ -1,1 +1,1 @@
-Welcome to the MAgic Lantern Workbench mlw-xsheet wiki!
+Welcome to the Magic Lantern Workbench mlw-xsheet wiki!
