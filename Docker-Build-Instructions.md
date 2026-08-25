@@ -11,3 +11,13 @@ docker build -t nicegui-dev .
 `````
 docker run -it --rm -p 8080:8080 -v $(pwd):/app nicegui-dev
 `````
+
+# Use Docker Compose
+
+`````
+docker compose up --build
+`````
+
+# Start Web GUI
+
+Open _http://localhost:8080_ in a Web Browser.
