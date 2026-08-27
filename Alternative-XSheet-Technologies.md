@@ -1,0 +1,21 @@
+This page provides references to alternative Exposure Sheet technologies, focusing on open source solutions.
+
+# Open Cel Animation (OCA)
+
+Open Cel Animation (.oca) is a free, open file format used to transfer traditional, frame-by-frame animation data between different digital art and editing programs.
+
+## How the Format Works
+
+* Standard Files: It uses a simple folder containing standard image files and text files written in JSON.
+* Open Standard: Anyone can create tools to read or write .oca files without paying fees.
+* Full Data Retention: It saves keyframes, layer setups, blending modes, and timing sheets instead of just flat video.
+
+## Supported Software
+
+You can export and import .oca files across multiple creative programs:
+
+* Krita: Used for drawing and creating the initial animation.
+* Blender: Used for 3D staging and compositing.
+* Adobe After Effects: Used for post-processing and effects.
+
+You can read the full technical details in the OCA Documentation.
