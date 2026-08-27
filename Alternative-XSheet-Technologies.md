@@ -23,7 +23,12 @@ You can read the full technical details in the OCA Documentation at https://code
 # Exchange Digital TimeSheet (XDTS)
 
 This specification enables the transfer of animation-specific timing information between CLIP STUDIO PAINT and other applications.
+OpenToonz has upport for this format.
 
 ## XDTS Extension
 
-The XDTS and unofficial extension information has been captured at https://github.com/shun-iwasawa/XDTS-uext
+The XDTS and unofficial extension information has been captured at https://github.com/shun-iwasawa/XDTS-uext.
+
+## XDTS Viewer
+
+There is an OpenToonz viewer that allows read-only viewing of the XDTS file: https://github.com/opentoonz/xdts_viewer.
