@@ -4,6 +4,8 @@ This page provides references to alternative Exposure Sheet technologies, focusi
 
 Open Cel Animation (.oca) is a free, open file format used to transfer traditional, frame-by-frame animation data between different digital art and editing programs.
 
+Documentation may be found at [OCA, The Open Cel Animation format](https://oca.rxlab.guide/).
+
 ## How the Format Works
 
 * Standard Files: It uses a simple folder containing standard image files and text files written in JSON.
@@ -17,13 +19,16 @@ You can export and import .oca files across multiple creative programs:
 * Krita: Used for drawing and creating the initial animation.
 * Blender: Used for 3D staging and compositing.
 * Adobe After Effects: Used for post-processing and effects.
+* Others
 
-You can read the full technical details in the OCA Documentation at https://codeberg.org/OCA/OCA.
+## Unofficial Extension
+
+Here is an example of an extension: https://codeberg.org/OCA/OCA.
 
 # Exchange Digital TimeSheet (XDTS)
 
 This specification enables the transfer of animation-specific timing information between CLIP STUDIO PAINT and other applications.
-OpenToonz has upport for this format.
+OpenToonz has support for this format.
 
 ## XDTS Extension
 
