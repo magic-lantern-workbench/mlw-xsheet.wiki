@@ -18,4 +18,12 @@ You can export and import .oca files across multiple creative programs:
 * Blender: Used for 3D staging and compositing.
 * Adobe After Effects: Used for post-processing and effects.
 
-You can read the full technical details in the OCA Documentation.
+You can read the full technical details in the OCA Documentation at https://codeberg.org/OCA/OCA.
+
+# Exchange Digital TimeSheet (XDTS)
+
+This specification enables the transfer of animation-specific timing information between CLIP STUDIO PAINT and other applications.
+
+## XDTS Extension
+
+The XDTS and unofficial extension information has been captured at https://github.com/shun-iwasawa/XDTS-uext
