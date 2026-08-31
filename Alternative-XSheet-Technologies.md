@@ -49,7 +49,7 @@ There is an OpenToonz viewer that allows read-only viewing of the XDTS file: htt
 
 # Animation X-Sheet
 
-This tool is an open-source web app and desktop build (MIT-licensed). It provides traditional, hybrid capabilities for studios needing a shareable, editable planning document.
+This tool is an open-source web app and desktop application (MIT-licensed). It provides traditional, hybrid capabilities for studios needing a shareable, editable planning document.
 
 * Web site: https://animationxsheet.com/
 * Github source: [Animation X-Sheet](https://github.com/dshepstone/Animation_X-Sheet)
