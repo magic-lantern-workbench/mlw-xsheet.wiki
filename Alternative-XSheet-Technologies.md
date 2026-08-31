@@ -46,3 +46,17 @@ The XDTS and unofficial extension information has been captured at https://githu
 ## XDTS Viewer
 
 There is an OpenToonz viewer that allows read-only viewing of the XDTS file: https://github.com/opentoonz/xdts_viewer.
+
+# Animation X-Sheet
+
+This tool is an open-source web app and desktop build (MIT-licensed). It provides traditional, hybrid capabilities for studios needing a shareable, editable planning document.
+
+## Features
+
+* Frame-by-frame planning with customizable columns (Keys, Breakdowns, Audio, Notes).
+* On-sheet drawing layer for thumbnails/arcs with stylus support.
+* Audio waveform import for precise sound sync.
+* PDF export for printable sheets.
+* Save/load in JSON for version control and collaboration.
+
+## Use cases: Traditional, hybrid, and student animators; studios needing a shareable, editable planning document.
