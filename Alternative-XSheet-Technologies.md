@@ -51,6 +51,10 @@ There is an OpenToonz viewer that allows read-only viewing of the XDTS file: htt
 
 This tool is an open-source web app and desktop build (MIT-licensed). It provides traditional, hybrid capabilities for studios needing a shareable, editable planning document.
 
+* Web site: https://animationxsheet.com/
+* Github source: [Animation X-Sheet](https://github.com/dshepstone/Animation_X-Sheet)
+* Other animation tools: https://shepstone.ca/software/
+
 ## Features
 
 * Frame-by-frame planning with customizable columns (Keys, Breakdowns, Audio, Notes).
@@ -59,4 +63,6 @@ This tool is an open-source web app and desktop build (MIT-licensed). It provide
 * PDF export for printable sheets.
 * Save/load in JSON for version control and collaboration.
 
-## Use cases: Traditional, hybrid, and student animators; studios needing a shareable, editable planning document.
+## Use cases
+
+Traditional, hybrid, and student animators; studios needing a shareable, editable planning document.
