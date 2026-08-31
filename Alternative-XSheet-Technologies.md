@@ -27,8 +27,21 @@ Here is an example of an extension: https://codeberg.org/OCA/OCA.
 
 # Exchange Digital TimeSheet (XDTS)
 
-This specification enables the transfer of animation-specific timing information between CLIP STUDIO PAINT and other applications.
-OpenToonz has support for this format.
+XDTS is a Celsys Standard Format.
+
+## What it is
+
+An open, software-agnostic file format for digital exposure sheets, developed by Celsys in collaboration with Toei Animation.
+
+## Benefits
+
+* Works with multiple animation apps (e.g., Clip Studio Paint and OpenToonz) 
+
+Supports automation, integration with production tools, and smooth data exchange.
+
+Used by studios like Nippon Animation and MOTHER.
+
+Open-source use: The format itself is open, and tools like _KritaToXDTS_ export Krita layers as image sequences with timing data saved in .xdts for use in Clip Studio Paint, OpenToonz, and more.
 
 ## XDTS Extension
 
