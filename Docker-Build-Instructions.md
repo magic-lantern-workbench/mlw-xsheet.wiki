@@ -10,7 +10,7 @@ docker compose up --build
 
 This will create a docker container called _nicegui_dev_.
 
-# Start Web GUI
+## Start Web GUI
 
 Open _http://localhost:8080_ in a Web Browser.
 
