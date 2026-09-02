@@ -8,7 +8,7 @@ To use the Docker Compose toolchain, do the following:
 docker compose up --build
 `````
 
-This will create a docker container called _nicegui_dev_.
+This will create a docker image, _mlw-xsheet-nicegui:latest_, and a container called _nicegui_dev_.
 
 ## Start Web GUI
 
