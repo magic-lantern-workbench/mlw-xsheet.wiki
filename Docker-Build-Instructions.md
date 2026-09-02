@@ -19,7 +19,7 @@ nicegui_dev  | INFO:     Started reloader process [1] using WatchFiles
 nicegui_dev  | INFO:     Started server process [11]
 nicegui_dev  | INFO:     Waiting for application startup.
 nicegui_dev  | INFO:     Application startup complete.
-````
+`````
 
 >[!Note]
 > Use Ctrl+C to exit the nicegui_dev container environment.
