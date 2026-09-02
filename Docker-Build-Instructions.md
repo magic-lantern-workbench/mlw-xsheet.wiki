@@ -6,13 +6,17 @@ This page provides information on how to create a Docker build environment for _
 docker build -t nicegui-dev .
 `````
 
-# Run the container with live code mounting
+This will build the image, _nicegui-dev:latest_.
+
+## Run the container with live code mounting
 
 `````
 docker run -it --rm -p 8080:8080 -v $(pwd):/app nicegui-dev
 `````
 
-# Use Docker Compose
+# Use Docker Compose (preferred)
+
+To use the Docker Compose toolchain, do the following:
 
 `````
 docker compose up --build
