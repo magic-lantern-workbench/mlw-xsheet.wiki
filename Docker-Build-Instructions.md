@@ -24,6 +24,12 @@ nicegui_dev  | INFO:     Application startup complete.
 >[!Note]
 > Use Ctrl+C to exit the nicegui_dev container environment.
 
+## Stopping Docker Containers
+
+`````
+docker compose down --rmi all --volumes --remove-orphans
+`````
+
 ## Start Web GUI
 
 Open _http://localhost:8080_ in a Web Browser.
