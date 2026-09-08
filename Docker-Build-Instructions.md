@@ -11,17 +11,6 @@ docker compose up -d
 
 This will create a docker image, _mlw-xsheet-nicegui:latest_, and a container called _nicegui_dev_.
 
-If successful, you should see something like
-
-`````
-nicegui_dev  | INFO:     Will watch for changes in these directories: ['/app']
-nicegui_dev  | INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
-nicegui_dev  | INFO:     Started reloader process [1] using WatchFiles
-nicegui_dev  | INFO:     Started server process [11]
-nicegui_dev  | INFO:     Waiting for application startup.
-nicegui_dev  | INFO:     Application startup complete.
-`````
-
 >[!Note]
 > Use Ctrl+C to exit the nicegui_dev container environment.
 
