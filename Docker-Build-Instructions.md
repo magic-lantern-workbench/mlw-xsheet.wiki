@@ -62,6 +62,25 @@ In production, the file dialogs open in `/data`, a named volume (`xsheet-data`),
 the app directory. The bundled schemas in `xml/` are still found by auto-detection. The server
 reads these environment variables: `MLW_DATA_DIR` (file dialog root; defaults to the working
 directory), `MLW_PORT` (default `8080`), `MLW_HOST` (default `0.0.0.0`), and `MLW_RELOAD`
-(`1`/`0`). `MLW_IMAGE` and `MLW_TAG` set the image name and tag, and `MLW_HOST_PORT` sets the
-host port in development.
+(`1`/`0`), `MLW_STORAGE_SECRET` (signs the per-user settings cookie), and
+`NICEGUI_STORAGE_PATH` (where per-user settings are saved; `/state` in production).
+`MLW_IMAGE` and `MLW_TAG` set the image name and tag, and `MLW_HOST_PORT` sets the host port in
+development.
+
+Production requires `MLW_STORAGE_SECRET`. Generate it once and keep it in `.env` (git-ignored),
+which compose reads automatically. Changing it signs everyone out of their saved settings.
+
+```
+echo "MLW_STORAGE_SECRET=$(openssl rand -hex 32)" >> .env
+```
+
+To put the example documents in the production data volume:
+
+```
+docker compose -f compose.yaml -f compose.prod.yaml cp examples/. xsheet:/data
+docker compose -f compose.yaml -f compose.prod.yaml exec -u root xsheet chown -R app:app /data
+```
+
+>[!Note]
+> Before you deploy, add **MLW_STORAGE_SECRET** to .env on the server; the production stack won't start without it.
 
