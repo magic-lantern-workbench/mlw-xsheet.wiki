@@ -2,9 +2,15 @@ Welcome to the Magic Lantern Workbench mlw-xsheet wiki!
 
 Here is a nice introduction with examples of how Exposure sheets have been used in professional productions: [Milowerx Media](http://www.milowerx.com/about/exposure-sheets/)
 
+Please refer to the README.md file for details on the features covered by the mlw-xsheet.
+
 # Why Another XSheet?
 
 The purpose of this project is to introduce an XML-based exposure sheet technology that uses a fully open-source licensed specification and toolchain implementation (not GPL). The Magic Lantern Workbench toolchain will exclusively use this specification; however, the MIT licensing will not exclude other uses, including corporate productization.
+
+The Magic Lantern Workbench Viewer provides a Web-based GUI for reviewing the exposure sheets that are compliant with this XML Schema.
+The Viewer provides XML editing and validation. It may also be used to see the exposure sheet layout in the traditional row/column
+grid format. PDF reports may be generated from the Viewer as well.
 
 # Alternatives
 
