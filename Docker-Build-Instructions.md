@@ -37,3 +37,8 @@ This will build the image, _nicegui-dev:latest_.
 `````
 docker run -it --rm -p 8080:8080 -v $(pwd):/app nicegui-dev
 `````
+
+# Docker Product Deployment
+
+To build a  Docker image ready for distribution, use these instructions.
+
