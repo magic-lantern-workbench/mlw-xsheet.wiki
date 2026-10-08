@@ -1,5 +1,10 @@
 The hierarchy of filmmaking moves from the smallest technical unit to larger narrative blocks: Shot → Scene → Sequence → Episode (or full-length feature film).
 
+## Table of Contents
+
+* [Shot](@shot)
+* [Scene](@scene)
+
 # Shot
 
 * Definition: A single, uninterrupted recording by a camera from the moment it starts rolling until it stops or cuts to another angle.
