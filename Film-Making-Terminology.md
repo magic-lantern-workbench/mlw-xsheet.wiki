@@ -2,9 +2,9 @@ The hierarchy of filmmaking moves from the smallest technical unit to larger nar
 
 # Shot
 
-• Definition: A single, uninterrupted recording by a camera from the moment it starts rolling until it stops or cuts to another angle.
-• Role: It is the most basic building block of a film (comparable to a single word or puzzle piece).
-• Examples: A close-up of a character's face, a wide shot of a city skyline, or a tracking shot following someone down a hallway.
+* Definition: A single, uninterrupted recording by a camera from the moment it starts rolling until it stops or cuts to another angle.
+* Role: It is the most basic building block of a film (comparable to a single word or puzzle piece).
+* Examples: A close-up of a character's face, a wide shot of a city skyline, or a tracking shot following someone down a hallway.
 
 # Scene
 
