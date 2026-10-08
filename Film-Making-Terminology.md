@@ -6,6 +6,7 @@ The hierarchy of filmmaking moves from the smallest technical unit to larger nar
 * [Scene](#scene)
 * [Sequence](#sequence)
 * [Episode](#episode)
+* [Production](#production)
 
 # Shot
 
@@ -30,3 +31,21 @@ The hierarchy of filmmaking moves from the smallest technical unit to larger nar
 * Definition: A complete, self-contained broadcast or streaming installment of a larger television series or serial narrative (composed of multiple sequences, scenes, and shots).
 * Role: It represents a major structural division of a TV show, usually with its own narrative arc, cliffhanger, or resolution, which ties into the larger season or series plot.
 * Examples: A single [5](https://www.google.com/goto?url=CAESYwHrOzAVnye0WdxwyqBbAZV8_lg1LqwaOwlTUdy2J3o65MtZ-lyR6YQCJAcKUFwUdwEjGqnIGUyaZ8nbg-BMssRwQb6QkQSPWFyj_FFcJ75YtHclvWorkttwVNStHzYgjhBtLw)0-minute installment of a drama series containing multiple distinct sequences from start to finish.
+
+# Production
+
+A production is the comprehensive enterprise, physical project, or operational process that brings together all the individual shots, scenes, sequences, and episodes to create a completed film, television show, commercial, or digital media work.
+While a shot is a single piece of footage and an episode is a single installment, the production is the entire umbrella term for the creative, financial, and logistical undertaking from start to finish.
+
+## Where it Fits in the Hierarchy
+
+* The Ultimate Umbrella: If shots make scenes, scenes make sequences, and sequences make episodes, then a production contains all of them. A multi-season television show or a multi-million-dollar movie is a single major production.
+* The Scale: It includes the people (cast and crew), the equipment, the budget, the studio, and the legal framework required to make the art happen.
+
+# Production as an Action (The Three Phases)
+
+In the film industry, "production" also refers to the actual making of the project, which is split into three distinct operational phases:
+
+1. Pre-Production (Planning): Writing the script, scouting locations, casting actors, budgeting, storyboarding shots, and designing costumes or sets.
+2. Production / Principal Photography (Shooting): The actual days on set where the cameras roll and the individual shots and scenes are captured.
+3. Post-Production (Finishing): Editing the shots together into sequences and episodes, adding sound design, color grading, visual effects, and delivering the final media.
