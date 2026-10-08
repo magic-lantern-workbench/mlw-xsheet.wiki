@@ -2,8 +2,10 @@ The hierarchy of filmmaking moves from the smallest technical unit to larger nar
 
 ## Table of Contents
 
-* [Shot](@shot)
-* [Scene](@scene)
+* [Shot](#shot)
+* [Scene](#scene)
+* [Sequence](#sequence)
+* [Episode](#episode)
 
 # Shot
 
