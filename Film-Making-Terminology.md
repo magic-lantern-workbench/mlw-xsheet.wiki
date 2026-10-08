@@ -30,7 +30,7 @@ The hierarchy of filmmaking moves from the smallest technical unit to larger nar
 
 * Definition: A complete, self-contained broadcast or streaming installment of a larger television series or serial narrative (composed of multiple sequences, scenes, and shots).
 * Role: It represents a major structural division of a TV show, usually with its own narrative arc, cliffhanger, or resolution, which ties into the larger season or series plot.
-* Examples: A single [Youtube](https://www.google.com/goto?url=CAESYwHrOzAVnye0WdxwyqBbAZV8_lg1LqwaOwlTUdy2J3o65MtZ-lyR6YQCJAcKUFwUdwEjGqnIGUyaZ8nbg-BMssRwQb6QkQSPWFyj_FFcJ75YtHclvWorkttwVNStHzYgjhBtLw) 0-minute installment of a drama series containing multiple distinct sequences from start to finish.
+* Examples: A single [Youtube](https://www.google.com/goto?url=CAESYwHrOzAVnye0WdxwyqBbAZV8_lg1LqwaOwlTUdy2J3o65MtZ-lyR6YQCJAcKUFwUdwEjGqnIGUyaZ8nbg-BMssRwQb6QkQSPWFyj_FFcJ75YtHclvWorkttwVNStHzYgjhBtLw) 5-minute installment of a drama series containing multiple distinct sequences from start to finish.
 
 # Production
 
