@@ -12,6 +12,13 @@ The Magic Lantern Workbench Viewer provides a Web-based GUI for reviewing the ex
 The Viewer provides XML editing and validation. It may also be used to see the exposure sheet layout in the traditional row/column
 grid format. PDF reports may be generated from the Viewer as well.
 
-# Alternatives
+## Alternative Exposure Sheet Technologies
 
 Here are some alternative open-source Exposure sheet technologies: https://github.com/magic-lantern-workbench/mlw-xsheet/wiki/Alternative-XSheet-Technologies. Please support these technologies as well.
+
+# Animation Development Resources
+
+Here are some resources related to using Exposure Sheets in animation production.
+
+* https://www.animationmeat.com/
+* https://blog.cg-wire.com/animation-file-formats-guide/
