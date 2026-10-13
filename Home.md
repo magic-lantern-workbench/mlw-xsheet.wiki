@@ -2,7 +2,13 @@ Welcome to the Magic Lantern Workbench mlw-xsheet wiki!
 
 Here is a nice introduction with examples of how Exposure sheets have been used in professional productions: [Milowerx Media](http://www.milowerx.com/about/exposure-sheets/)
 
-Please refer to the README.md file for details on the features covered by the mlw-xsheet.
+# Current Release
+
+The current release is v1.4.0 (See https://github.com/magic-lantern-workbench/mlw-xsheet/releases/tag/v1.4.0). Production builds are not
+yet being generated and released. However, a Docker Compose file is available for generating a production build and instructions are
+available if you choose to do so.
+
+Please refer to the README.md file for details on the features provided by the mlw-xsheet.
 
 # Why Another XSheet?
 
