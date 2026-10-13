@@ -1,5 +1,7 @@
 The hierarchy of filmmaking moves from the smallest technical unit to larger narrative blocks: Shot → Scene → Sequence → Episode (or full-length feature film).
 
+mlw-xsheet follows this nomenclature.
+
 ## Table of Contents
 
 * [Shot](#shot)
