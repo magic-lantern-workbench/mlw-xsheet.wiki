@@ -1,6 +1,6 @@
 Welcome to the Magic Lantern Workbench mlw-xsheet wiki!
 
-Here is a nice introduction with examples of how Exposure sheets have been used in professional productions: [Milowerx Media](http://www.milowerx.com/about/exposure-sheets/)
+Here is a nice introduction with examples of how Exposure Sheets have been used in professional productions: [Milowerx Media](http://www.milowerx.com/about/exposure-sheets/)
 
 # Current Release
 
