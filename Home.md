@@ -4,7 +4,7 @@ Here is a nice introduction with examples of how Exposure Sheets have been used 
 
 # Current Release
 
-The current release is v1.4.0 (See https://github.com/magic-lantern-workbench/mlw-xsheet/releases/tag/v1.4.0). Production builds are not
+The current release is v1.5.0 (See https://github.com/magic-lantern-workbench/mlw-xsheet/releases/tag/v1.5.0). Production builds are not
 yet being generated and released. However, a Docker Compose file is available for generating a production build and instructions are
 available if you choose to do so.
 
