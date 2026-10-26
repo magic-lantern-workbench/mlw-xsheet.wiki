@@ -1,16 +1,26 @@
 # Features
 
-Several people can use one server at the same time. Every browser tab has its own editing session: the open document, undo/redo history, validation results, and XSheet view. Some things are saved per logged-in user, in **Valkey**, so they survive reloads and server restarts and follow that user to any browser or tab they log in from (and are not shared with anyone else using the same browser):
+Several people can use one server at the same time. Every browser tab has its own editing session: the open document, undo/redo history, validation results, and XSheet view. Users are now distinguished by user/role accounts that are registered with a **Keycloak** server. Magic Lantern Workbench provides a Docker Compose configuration for _Keycloak_ via the mlw-platform open-source project; however, mlw-xsheet may be configured to use another _Keycloak_ server if necessary or desired.
+
+Some things are saved per logged-in user, in **Valkey**, so they survive reloads and server restarts and follow that user to any browser or tab they log in from (and are not shared with anyone else using the same browser):
 
 * **Preferences** (including the Sketchpad's text type and size) and the chosen schema, and whether the XML tab is shown (XML > XML Editor).
 * **Recent files** (File > Open Recent) and the folder File > Open starts in.
 * **Unsaved changes.** Edits are saved as a draft as you type. Reloading the page (or opening a new tab) reopens the document you were last working on, with your unsaved changes and the * indicator; Undo takes you back to the saved text. Each file keeps its own draft, so if you switch to another file without saving, reopening the first one asks whether to restore its changes. A draft is removed when you save, or when you close the file and choose not to save. A never-saved document is restored too.
 
-Documents are no longer shared (pre v1.6.0 release behavior). Instead, mlw-xsheet has been integrated with mlw-storage to provide a remote back-end server for storing and managing the exposure sheets in the user's private storage location.
+Documents are no longer shared (pre v1.6.0 release behavior). Instead, mlw-xsheet has been integrated with the Magic Lantern Workbench mlw-storage solution to provide a remote back-end server for storing and managing the exposure sheets in the user's private storage location.
 
-# Per-user storage in Valkey
+# Keycloak Integration
 
-**Valkey** is the open-source (BSD-3-Clause), Redis-compatible in-memory database from the Linux Foundation; the app talks to it with the standard Redis protocol. _compose.yaml_ runs a valkey service (_valkey/valkey:8-alpine_, append-only persistence in the _valkey-data_ volume, not published on the host; the development override publishes it on 127.0.0.1:6380 for inspection) and points the app at it. These environment variables control it (in _**.env**_):
+**Keycloak** is an open source solution for user/role management. mlw-xsheet has been integrated with this utility to provide user logins. That means users and their roles must be pre-defined in the _Keycloak_ database.
+
+# Per-user Storage in Valkey
+
+**Valkey **is a service that is bundled with the default mlw-xsheet application (as a Docker Compose utility).
+
+**Valkey** is the open-source (BSD-3-Clause), Redis-compatible in-memory database from the Linux Foundation; the app talks to it with the standard Redis protocol. _compose.yaml_ runs a valkey service (_valkey/valkey:8-alpine_, append-only persistence in the _valkey-data_ volume, not published on the host; the development override publishes it on 127.0.0.1:6380 for inspection) and points the app at it.
+
+These environment variables control it (in _**.env**_):
 
 | Variable | Meaning |
 |----------|---------|
@@ -20,3 +30,7 @@ Documents are no longer shared (pre v1.6.0 release behavior). Instead, mlw-xshee
 | MLW_VALKEY_HOST_PORT | Development only: the localhost port Valkey is published on; default 6380. |
 
 If Valkey is off, or can't be reached, the app falls back to the old behaviour: the same data is kept per browser (by cookie) in NICEGUI_STORAGE_PATH, and a note is written to the server log.
+
+# Per-user Storage in mlw-storage
+
+_mlw-xsheet_ has now been integrated with **SFTPGo** to provide access to remote storage. The Magic Lantern Workbench project, _mlw-storage_, provides a wrapper around _SFTPGo_ to provide Keycloak integration for user/role management and per-user storage solutions for local file systems and removable media (i.e. USB Drive/HDD/SDD).
