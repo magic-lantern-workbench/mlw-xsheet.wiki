@@ -8,7 +8,7 @@ Some things are saved per logged-in user, in **Valkey**, so they survive reloads
 * **Recent files** (File > Open Recent) and the folder File > Open starts in.
 * **Unsaved changes.** Edits are saved as a draft as you type. Reloading the page (or opening a new tab) reopens the document you were last working on, with your unsaved changes and the * indicator; Undo takes you back to the saved text. Each file keeps its own draft, so if you switch to another file without saving, reopening the first one asks whether to restore its changes. A draft is removed when you save, or when you close the file and choose not to save. A never-saved document is restored too.
 
-Documents are no longer shared (pre v1.6.0 release behavior). Instead, mlw-xsheet has been integrated with the Magic Lantern Workbench mlw-storage solution to provide a remote back-end server for storing and managing the exposure sheets in the user's private storage location.
+Documents are no longer shared (pre v1.6.0 release behavior). Instead, _mlw-xsheet_ has been integrated with the Magic Lantern Workbench **mlw-storage** solution to provide a remote back-end server for storing and managing the exposure sheets in the user's private storage location.
 
 # Keycloak Integration
 
