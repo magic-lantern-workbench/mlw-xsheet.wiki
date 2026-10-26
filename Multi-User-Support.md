@@ -42,7 +42,7 @@ Users who log in with _Keycloak_ can open and save exposure sheets in their own 
 
 The _mlw-storage_ stack running with its _Keycloak_ login enabled and reachable from the app (in development, on the _mlw-platform_default_ network, as _mlw-proxy_); users who hold the _Keycloak_ role **mlw-user**.
 
-Set these in .env:
+Set these in **.env**:
 
 | Variable | Meaning |
 |----------|---------|
