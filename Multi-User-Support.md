@@ -1,3 +1,5 @@
+# Features
+
 Several people can use one server at the same time. Every browser tab has its own editing session: the open document, undo/redo history, validation results, and XSheet view. Some things are saved per logged-in user, in **Valkey**, so they survive reloads and server restarts and follow that user to any browser or tab they log in from (and are not shared with anyone else using the same browser):
 
 * **Preferences** (including the Sketchpad's text type and size) and the chosen schema, and whether the XML tab is shown (XML > XML Editor).
