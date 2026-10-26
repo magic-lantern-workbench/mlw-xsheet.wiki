@@ -4,8 +4,17 @@ Several people can use one server at the same time. Every browser tab has its ow
 * **Recent files** (File > Open Recent) and the folder File > Open starts in.
 * **Unsaved changes.** Edits are saved as a draft as you type. Reloading the page (or opening a new tab) reopens the document you were last working on, with your unsaved changes and the * indicator; Undo takes you back to the saved text. Each file keeps its own draft, so if you switch to another file without saving, reopening the first one asks whether to restore its changes. A draft is removed when you save, or when you close the file and choose not to save. A never-saved document is restored too.
 
-Documents are shared: everyone sees the same files in the data directory. If you save a file that someone else has saved since you opened it, you're asked before overwriting their changes.
+Documents are no longer shared (pre v1.6.0 release behavior). Instead, mlw-xsheet has been integrated with mlw-storage to provide a remote back-end server for storing and managing the exposure sheets in the user's private storage location.
 
 # Per-user storage in Valkey
 
 **Valkey** is the open-source (BSD-3-Clause), Redis-compatible in-memory database from the Linux Foundation; the app talks to it with the standard Redis protocol. _compose.yaml_ runs a valkey service (_valkey/valkey:8-alpine_, append-only persistence in the _valkey-data_ volume, not published on the host; the development override publishes it on 127.0.0.1:6380 for inspection) and points the app at it. These environment variables control it (in _**.env**_):
+
+| Variable | Meaning |
+|----------|---------|
+| MLW_VALKEY_URL | The server, default valkey://valkey:6379/0. Set it empty to turn Valkey off. |
+| MLW_VALKEY_PASSWORD | Optional: the password Valkey requires (given to both Valkey and the app). |
+| MLW_VALKEY_PREFIX | Prefix of every key; default mlw:xsheet. |
+| MLW_VALKEY_HOST_PORT | Development only: the localhost port Valkey is published on; default 6380. |
+
+If Valkey is off, or can't be reached, the app falls back to the old behaviour: the same data is kept per browser (by cookie) in NICEGUI_STORAGE_PATH, and a note is written to the server log.
