@@ -12,7 +12,7 @@ Documents are no longer shared (pre v1.6.0 release behavior). Instead, _mlw-xshe
 
 # Keycloak Integration
 
-**Keycloak** is an open source solution for user/role management. mlw-xsheet has been integrated with this utility to provide user logins. That means users and their roles must be pre-defined in the _Keycloak_ database.
+**Keycloak** is an open source solution for user/role management. _mlw-xsheet_ has been integrated with this utility to provide user logins. That means users and their roles must be pre-defined in the _Keycloak_ database.
 
 # Per-user Storage in Valkey
 
